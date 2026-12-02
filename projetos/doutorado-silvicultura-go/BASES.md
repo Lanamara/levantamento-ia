@@ -1,6 +1,6 @@
 # Versões das bases de dados
 
-Verificado em 2026-11-01. NOVA = saiu versão maior que a usada no projeto; NAO-VERIFICADO = a fonte não respondeu ou mudou de formato (confira à mão). Depois de atualizar o projeto, mude `versao_usada` em `bases.json`.
+Verificado em 2026-12-02. NOVA = saiu versão maior que a usada no projeto; NAO-VERIFICADO = a fonte não respondeu ou mudou de formato (confira à mão). Depois de atualizar o projeto, mude `versao_usada` em `bases.json`.
 
 | Base | Estado | Versão usada | Mais recente encontrada | Fonte |
 |---|---|---:|---:|---|
