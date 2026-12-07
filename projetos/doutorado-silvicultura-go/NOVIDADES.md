@@ -2,6 +2,16 @@
 
 Trabalhos encontrados pela atualização automática (OpenAlex), que ainda não estão no levantamento nem na sua lista de referências. São candidatos: leia antes de incluir. ⚠ conferir = a revista não está no DOAJ, no CWTS Core nem na planilha do Qualis (não quer dizer predatória); ⛔ = artigo retratado.
 
+## Busca de 2026-12-07 (5)
+
+| Frente | Ano | Referência | Revista | Indicadores |
+|---|---:|---|---|---|
+| 1-hiperespectral | 2026 | Gabriele Delogu. [Comparing forest tree species classification models across Italy using PRISMA hyperspectral, Sentinel-2, and simulated Landsat 10 data](https://doi.org/10.1016/j.srs.2026.100554) | Science of Remote Sensing | DOAJ · CWTS Core |
+| 5-fragilidade-ahp | 2026 | Edgel O. Escomen. [Land Suitability Mapping for High-Value Crops: Implications for Food Security in Lanao del Sur, Philippines](https://doi.org/10.32526/ennrj/25/20260117) | Environment and Natural Resources Journal | DOAJ · CWTS Core |
+| 5-fragilidade-ahp | 2026 | Sharmistha Chatterjee. [Monastic Space and Landscape Archaeology at Nalanda: Reconstructing Land-Use Practices through GIS-Based Spatial Modeling](https://doi.org/10.47509/aa.2026.v17i.17) | Ancient Asia | DOAJ |
+| 5-fragilidade-ahp | 2026 | Akmal Hasan. [ANALISIS KESESUAIAN SPASIAL LAHAN UNTUK PENGEMBANGAN KAWASAN EDUWISATA DI KABUPATEN SINJAI, SULAWESI SELATAN: INTEGRASI BAHAYA BANJIR, SUMBER DAYA EDUKASI, DAN AKSESIBILITAS](https://doi.org/10.23969/jp.v11i04.75355) | Pendas Jurnal Ilmiah Pendidikan Dasar | DOAJ |
+| 6-goias-seringueira | 2026 | Lucas Mateo Tabares Franco. [Look before acting: monitoring and thresholds with evidence](https://doi.org/10.5281/zenodo.24816103) | Zenodo (CERN European Organization for Nuclear Research) | ⚠ conferir |
+
 ## Busca de 2026-12-02 (41)
 
 | Frente | Ano | Referência | Revista | Indicadores |
