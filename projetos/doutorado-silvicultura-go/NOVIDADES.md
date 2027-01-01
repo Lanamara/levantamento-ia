@@ -2,6 +2,36 @@
 
 Trabalhos encontrados pela atualização automática (OpenAlex), que ainda não estão no levantamento nem na sua lista de referências. São candidatos: leia antes de incluir. ⚠ conferir = a revista não está no DOAJ, no CWTS Core nem na planilha do Qualis (não quer dizer predatória); ⛔ = artigo retratado.
 
+## Busca de 2027-01-01 (25)
+
+| Frente | Ano | Referência | Revista | Indicadores |
+|---|---:|---|---|---|
+| 1-hiperespectral | 2026 | Hamed Gamaleldien. [Spectral–spatial classification of EnMAP imagery for mapping the Al-Uyaynah carbonatites, United Arab Emirates](https://doi.org/10.3389/frsen.2026.2016431) | Frontiers in Remote Sensing | DOAJ · CWTS Core |
+| 1-hiperespectral | 2026 | Adenan Yandra Nofrizal. [Multi-scale retrieval of Norway spruce leaf functional traits using DART-based hybrid inversion of airborne CASI and satellite EnMAP hyperspectral data](https://doi.org/10.1016/j.srs.2026.100573) | Science of Remote Sensing | DOAJ · CWTS Core |
+| 1-hiperespectral | 2026 | Bruno Rech. [Performance and limitations of hyperspectral data for chlorophyll-a retrieval with random forest modeling across optical water types](https://doi.org/10.1016/j.jag.2026.105730) | International Journal of Applied Earth Observation and Geoinformation | DOAJ · CWTS Core |
+| 1-hiperespectral | 2026 | Maxime Troiani. [A review of 25 years of satellite hyperspectral data in crop monitoring in preparation for CHIME and EAGLE-VSWIR](https://doi.org/10.3389/frsen.2026.2010282) | Frontiers in Remote Sensing | DOAJ · CWTS Core |
+| 1-hiperespectral | 2026 | Lishuang Sun. [A new Suaeda salsa vegetation index based on hyperspectral images for rapid and accurate Suaeda salsa mapping](https://doi.org/10.1016/j.ecss.2026.110512) | Estuarine, Coastal and Shelf Science | CWTS Core |
+| 1-hiperespectral | 2026 | Sabrina Terracciano. [Hyperspectral Shoreline Extraction in Posidonia Banquette Environments](https://doi.org/10.3390/rs18244316) | Remote Sensing | DOAJ · CWTS Core |
+| 2-lidar-referencia | 2026 | Veronika Leitold. [Assessing the Carbon and Forest Structure Benefits of Protected Areas and Indigenous Landscapes in Brazil With GEDI: Implications for Conservation and Climate](https://doi.org/10.1029/2026ef009557) | Earth's Future | DOAJ · CWTS Core |
+| 3-fusao-ml | 2026 | Yan Lan. [Tree-Scale Topography Complements UAV LiDAR-Derived Structural Attributes for Individual-Tree Aboveground Carbon Stock Estimation on a Subtropical Karst Plateau](https://doi.org/10.3390/plants15243958) | Plants | DOAJ · CWTS Core |
+| 3-fusao-ml | 2026 | Man Su. [Machine learning-based multi-source remote sensing estimation of carbon density for different stands in a typical forest region in Northeast China.](https://doi.org/10.13287/j.1001-9332.202612.005) | PubMed | ⚠ conferir |
+| 4-idade-produtividade | 2026 | 홍석환. [Burn Severity across Protected Areas under Different Management Regimes: The 2025 Gyeongbuk Megafire, Korea](https://doi.org/10.54406/jnpr.2026.17.2.513) | Korea National Park Research Institute | ⚠ conferir |
+| 5-fragilidade-ahp | 2026 | Yerzhan ZHUSSUPOV. [GEOINFORMATION MODEL FOR AGRICULTURAL LAND SUITABILITY ASSESSMENT IN ALMATY REGION](https://doi.org/10.51885/3134-8009_jes_2026_4_8) | EKTU Journal of Engineering Sciences | ⚠ conferir |
+| 5-fragilidade-ahp | 2026 | Bhat Irfan Manzoor. [An AHP–Fuzzy Assessment of Green-Space Suitability in the Srinagar Metropolitan Region](https://doi.org/10.9734/jgeesi/2026/v30i121163) | Journal of Geography Environment and Earth Science International | CWTS Core |
+| 5-fragilidade-ahp | 2026 | Souleymane Kientega. [GIS–AHP and techno-economic analysis and optimization of green hydrogen production in Morocco using hybrid renewable energy systems](https://doi.org/10.1016/j.jpowsour.2026.242239) | Journal of Power Sources | CWTS Core |
+| 5-fragilidade-ahp | 2026 | Melisa Pascawati Todingan. [Perkembangan Analisis Kesesuaian Lahan Tanaman Jagung Menggunakan Sistem Informasi Geografis: Tinjauan Literatur](https://doi.org/10.35791/44mcvy93) | Jurnal Agroekosistem | ⚠ conferir |
+| 5-fragilidade-ahp | 2026 | A. Konsue. [Selection Stability and Spatial Uncertainty in GIS Screening for Seven Legumes in Northeastern Thailand](https://doi.org/10.52939/ijg.v22i12(b).5359) | International Journal of Geoinformatics | CWTS Core |
+| 5-fragilidade-ahp | 2026 | Khadija Bibi. [Spatial heterogeneity of organic agricultural suitability in mountainous landscapes: evidence from Swat, Pakistan](https://doi.org/10.1007/s41324-026-00729-1) | Spatial Information Research | CWTS Core |
+| 5-fragilidade-ahp | 2026 | Favour Okikiri. [An Evaluation of Utility-Scale Solar Photovoltaic Farm Suitability and Potential for Sustainable Energy Development in Nigeria using GIS-MCDA](https://doi.org/10.5281/zenodo.25790890) | Zenodo (CERN European Organization for Nuclear Research) | ⚠ conferir |
+| 5-fragilidade-ahp | 2026 | Mohammad Abdullah Almubaidin. [GIS and Remote Sensing Applications for Agricultural Practice Suitability Assessment: A Systematic Review of Methods and Selection Criteria](https://doi.org/10.3390/geographies0004702963) | Geographies | DOAJ · CWTS Core |
+| 5-fragilidade-ahp | 2026 | Ran LI. [Comprehensive ecological risk assessment of coal resource development in shallow groundwater areas: A case study of a coal mine in the Huang-Huai-Hai Plain](https://doi.org/10.16030/j.heg.202502068) | Shuiwen dizhi gongcheng dizhi | DOAJ |
+| 5-fragilidade-ahp | 2026 | Gamachu Meskele. [Application of Drone Survey and Photogrammetry in Enhancing Agricultural Quality: A Case Study of Smallholder Farmers in Guduru District](https://doi.org/10.11648/j.ir.20260102.16) |  |  |
+| 5-fragilidade-ahp | 2026 | Irsal Marsudi Sam. [Evaluasi Kesesuaian Lahan untuk Perencanaan Pembangunan Jalur Rel Kereta Api di Kota Makassar](https://doi.org/10.35965/ursj.v9i1.9038) | Urban and Regional Studies Journal | ⚠ conferir |
+| autor: Nicolas Baghdadi | 2026 | Saeideh Maleki. [Canopy Penetration of SWOT Ka-Band in Dense Tropical Forests of French Guiana](https://doi.org/10.1109/lgrs.2026.3761842) | IEEE Geoscience and Remote Sensing Letters | CWTS Core |
+| autor: Ralph Dubayah | 2026 | Lei Ma. [The effects of global climate change on forest carbon sequestration potential in vegetation](https://doi.org/10.1038/s43247-026-04265-6) | Communications Earth & Environment | DOAJ · CWTS Core |
+| autor: Ricardo Dalagnol | 2026 | Dafeng Zhang. [Global mangrove carbon storage and multi-decadal flux dynamics](https://doi.org/10.1088/1748-9326/aecb85) | Environmental Research Letters | DOAJ · CWTS Core |
+| autor: Ricardo Dalagnol | 2026 | Daniel Braga. [Transitioning Towards a Hybrid Sustainable Forest Management System Integrating Timber Production and Ecological Restoration in Brazilian Forest Concessions](https://doi.org/10.3390/f0004781140) | Forests | CWTS Core |
+
 ## Busca de 2026-12-07 (5)
 
 | Frente | Ano | Referência | Revista | Indicadores |
